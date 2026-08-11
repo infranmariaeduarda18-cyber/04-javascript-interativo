@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagens</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .galeria img {
+            width: 200px;
+            height: 150px;
+
+            object-fit: cover;
+
+            margin: 10px;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        .galeria img.ampliada {
+            width: 400px;
+            height: 300px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Galeria de Imagens</h1>
+
+    <div class="galeria">
+
+        <img
+            src="https://picsum.photos/id/10/400/300"
+            alt="Paisagem 1"
+        >
+
+        <img
+            src="https://picsum.photos/id/20/400/300"
+            alt="Paisagem 2"
+        >
+
+        <img
+            src="https://picsum.photos/id/30/400/300"
+            alt="Paisagem 3"
+        >
+
+    </div>
+
+    <script>
+
+        const imagens = document.querySelectorAll(".galeria img");
+
+        imagens.forEach(function(imagem) {
+
+            imagem.addEventListener("click", function() {
+
+                imagem.classList.toggle("ampliada");
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

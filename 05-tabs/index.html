@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Abas</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        .conteudo {
+            display: none;
+
+            margin: 20px auto;
+
+            width: 500px;
+
+            padding: 20px;
+
+            background-color: #eeeeee;
+
+            border-radius: 10px;
+        }
+
+        .ativo {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Sistema de Tabs</h1>
+
+    <div>
+
+        <button onclick="abrirAba('html')">
+            HTML
+        </button>
+
+        <button onclick="abrirAba('css')">
+            CSS
+        </button>
+
+        <button onclick="abrirAba('javascript')">
+            JavaScript
+        </button>
+
+    </div>
+
+    <div id="html" class="conteudo ativo">
+
+        <h2>HTML</h2>
+
+        <p>
+            HTML é usado para estruturar páginas web.
+        </p>
+
+    </div>
+
+    <div id="css" class="conteudo">
+
+        <h2>CSS</h2>
+
+        <p>
+            CSS é usado para estilizar páginas web.
+        </p>
+
+    </div>
+
+    <div id="javascript" class="conteudo">
+
+        <h2>JavaScript</h2>
+
+        <p>
+            JavaScript adiciona interatividade às páginas.
+        </p>
+
+    </div>
+
+    <script>
+
+        function abrirAba(nome) {
+
+            const conteudos = document.querySelectorAll(".conteudo");
+
+            conteudos.forEach(function(conteudo) {
+                conteudo.classList.remove("ativo");
+            });
+
+            document
+                .getElementById(nome)
+                .classList
+                .add("ativo");
+        }
+
+    </script>
+
+</body>
+</html>

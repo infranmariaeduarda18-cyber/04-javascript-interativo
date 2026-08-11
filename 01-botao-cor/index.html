@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botão que muda de cor</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Botão Interativo</h1>
+
+    <button id="botao">Passe o mouse aqui</button>
+
+    <script>
+        const botao = document.getElementById("botao");
+
+        botao.addEventListener("mouseenter", function() {
+            botao.style.backgroundColor = "blue";
+            botao.style.color = "white";
+        });
+
+        botao.addEventListener("mouseleave", function() {
+            botao.style.backgroundColor = "lightgray";
+            botao.style.color = "black";
+        });
+    </script>
+
+</body>
+</html>
